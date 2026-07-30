@@ -1,28 +1,46 @@
-# Responsive-web-UX
-# Responsive Web UX
+# Responsive Web UX Design
 
-## Objective
+## Overview
 
-To design a responsive website that provides a seamless user experience across mobile, tablet, and desktop devices.
+This project focuses on designing a responsive web experience that delivers a seamless and consistent user interface across desktop, tablet, and mobile devices. The design prioritises usability, accessibility, and performance to ensure users can easily navigate and interact with the website on any screen size.
+
+## Objectives
+
+- Create a consistent experience across all devices
+- Improve usability and accessibility
+- Ensure intuitive navigation and clear content hierarchy
+- Optimise layouts for different screen sizes
+
+## Design Process
+
+- User Research
+- Wireframing
+- Responsive Layout Design
+- High-Fidelity UI Design
+- Interactive Prototyping
+- Usability Testing
+
+## Key Features
+
+- Mobile-first design approach
+- Flexible grid system
+- Responsive navigation
+- Optimised typography and spacing
+- Accessible components
+- Consistent design system
 
 ## Tools Used
 
-* Figma
+- Figma
+- FigJam
 
-## Screens Designed
+## Deliverables
 
-* Mobile View
-* Tablet View
-* Desktop View
-
-## UX Principles Applied
-
-* Mobile Friendly Design
-* Easy Navigation
-* Consistent Layout
-* Readable Content
-* Responsive User Experience
+- User Research
+- Wireframes
+- Responsive UI Designs
+- Interactive Prototype
 
 ## Outcome
 
-Created a responsive web design that adapts to different screen sizes while maintaining usability, accessibility, and visual consistency.
+The responsive web design provides a smooth and engaging user experience across desktop, tablet, and mobile devices, ensuring accessibility, consistency, and ease of use for all users.
